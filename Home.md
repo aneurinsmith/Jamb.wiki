@@ -4,9 +4,9 @@ In reference to a regular building window, a "Jamb" refers to the vertical side 
 #
 
 ### Widgets
-`base_widget`
-`Window`
-`Container`
+* `base_widget`
+* `Window`
+* `Container`
 
 ### Events
-[`event_loop`](event_loop)
+* [`event_loop`](event_loop)
